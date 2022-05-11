@@ -1,0 +1,9 @@
+# Welcome to the UserAccount wiki!
+
+## Pre-step
+* Mysql
+* Create schema 'testdb'
+* Modify application.properties in project UserAccount and BlacklistUserAccount
+  * spring.datasource.url = jdbc:mysql://localhost:3306/testdb -> to your local pc mysql
+  * spring.datasource.username = admin -> mysql user name
+  * spring.datasource.password = admin -> mysql user pass
